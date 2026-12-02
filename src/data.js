@@ -5,7 +5,7 @@ export const perfil = {
   cargo: 'desenvolvedor php / full-stack',
   tagCard: 'dev php\nfull-stack',
   apresentacao:
-    'Construo sistemas, APIs e integrações em PHP. Mantenho um SaaS legado usado por milhares de clientes e escrevo a versão moderna dele em PHP 8.',
+    'Construo sistemas, APIs e integrações em PHP. Atualmente atuo como desenvolvedor júnior e dou manutenção em sistemas legados, desenvolvo aplicações mobile e estou graduando em Sistemas de Informação pela UFU.',
   foto: '/foto.jpg',
   fotoAlt: 'Mateus Moreira sorrindo, de boné claro e moletom escuro com capuz',
   localizacao: 'Uberlândia, MG — Brasil',
