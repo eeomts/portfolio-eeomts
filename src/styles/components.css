@@ -1,0 +1,52 @@
+/* Componentes do design system (classes mm-*). */
+
+.mm-label { font-family: var(--font-sans); font-size: 12px; line-height: 16px; letter-spacing: 0.01em; color: var(--ink-faint); text-transform: lowercase; }
+
+/* Botão pill com seta */
+.mm-btn { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-sans); font-size: 14px; font-weight: 500; text-decoration: none; color: var(--ink); }
+.mm-btn__label { display: inline-flex; align-items: center; height: 44px; padding: 0 var(--space-6); border-radius: var(--radius-pill); transition: box-shadow .2s ease; }
+.mm-btn__arrow { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: var(--radius-pill); transition: transform .25s ease; }
+.mm-btn--solid .mm-btn__label, .mm-btn--solid .mm-btn__arrow { background: var(--invert); color: var(--on-invert); }
+.mm-btn--outline .mm-btn__label, .mm-btn--outline .mm-btn__arrow { box-shadow: inset 0 0 0 1px var(--line-strong); color: var(--ink); }
+.mm-btn:hover .mm-btn__arrow { transform: rotate(45deg); }
+.mm-btn--outline:hover .mm-btn__label { box-shadow: inset 0 0 0 1px var(--ink); }
+.mm-btn:focus-visible { border-radius: var(--radius-pill); }
+
+/* Grupo de skills */
+.mm-skill { border: 1px solid var(--line); border-radius: var(--radius-lg); padding: var(--space-6); background: var(--bg); }
+.mm-skill__title { margin: 0 0 var(--space-3); font-size: 18px; line-height: 24px; font-weight: 500; color: var(--ink); }
+.mm-skill__items { margin: 0; font-family: var(--font-mono); font-size: 12px; line-height: 20px; color: var(--ink-muted); }
+.mm-skill--highlight { background: var(--invert); border-color: var(--invert); }
+.mm-skill--highlight .mm-skill__title, .mm-skill--highlight .mm-skill__items { color: var(--on-invert); }
+
+/* Linha da timeline */
+.mm-row { display: grid; grid-template-columns: 1fr 1.3fr 2fr; gap: var(--space-6); align-items: center; padding: var(--space-4) var(--space-12); border-top: 1px solid var(--line); color: var(--ink); transition: background-color .2s ease; }
+.mm-row:hover { background: var(--surface-300); }
+.mm-row__when { display: flex; flex-direction: column; }
+.mm-row__period { font-size: 15px; line-height: 22px; }
+.mm-row__duration { font-size: 12px; line-height: 16px; color: var(--ink-faint); }
+.mm-row__org { font-size: 15px; font-weight: 500; }
+.mm-row__role { display: flex; flex-wrap: wrap; gap: 0 var(--space-3); font-family: var(--font-mono); font-size: 13px; line-height: 20px; }
+.mm-row__stack { color: var(--ink-muted); }
+.mm-row__stack::before { content: '| '; color: var(--ink-faint); }
+.mm-row--active, .mm-row--active:hover { background: var(--invert); color: var(--on-invert); }
+.mm-row--active .mm-row__duration, .mm-row--active .mm-row__stack, .mm-row--active .mm-row__stack::before { color: var(--on-invert); }
+
+/* Card de projeto */
+.mm-card { display: flex; flex-direction: column; background: var(--surface-200); border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; }
+.mm-card__img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.mm-card__body { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-6); flex-grow: 1; }
+.mm-card__title { margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; letter-spacing: -0.01em; color: var(--ink); }
+.mm-card__desc { margin: 0; font-size: 15px; line-height: 22px; color: var(--ink-muted); }
+.mm-card__tags { margin: 0; font-family: var(--font-mono); font-size: 12px; line-height: 20px; color: var(--ink-faint); }
+.mm-card__actions { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: auto; padding-top: var(--space-4); }
+
+/* Linha de contato */
+.mm-contact { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-6) 0; border-top: 1px solid var(--line); text-decoration: none; }
+.mm-contact__value { display: inline-flex; align-items: center; gap: var(--space-2); font-size: clamp(20px, 3vw, 28px); line-height: 1.2; font-weight: 500; letter-spacing: -0.02em; color: var(--ink); }
+.mm-contact__value svg { transition: transform .25s ease; }
+.mm-contact:hover .mm-contact__value svg { transform: translate(3px, -3px); }
+
+@media (max-width: 860px) {
+  .mm-row { grid-template-columns: 1fr; gap: var(--space-1); padding: var(--space-4) var(--space-6); }
+}
